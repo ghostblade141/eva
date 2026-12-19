@@ -1,10 +1,6 @@
 {
   "name": "eva",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "minAppVersion": "1.6.0",
-  "author": "eva contributors",
-  "modes": [
-    "dark",
-    "light"
-  ]
+  "author": "eva contributors"
 }
